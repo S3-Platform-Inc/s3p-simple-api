@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DocumentItem",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": ["integer", "null"],
+      "description": "Идентификатор документа (может быть null, если документ еще не сохранена)"
+    },
+    "title": {
+      "type": "string",
+      "description": "Заголовок документа"
+    },
+    "abstract": {
+      "type": ["string", "null"],
+      "description": "Аннотация или summary документа"
+    },
+    "text": {
+      "type": ["string", "null"],
+      "description": "Текст документа"
+    },
+    "link": {
+      "type": "string",
+      "format": "uri",
+      "description": "Ссылка на оригинал новости"
+    },
+    "storage": {
+      "type": ["string", "null"],
+      "description": "путь хранения оригинала документа"
+    },
+    "other": {
+      "type": ["object", "null"],
+      "additionalProperties": true,
+      "description": "Дополнительные метаданные"
+    },
+    "published": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время публикации"
+    },
+    "loaded": {
+      "type": ["string", "null"],
+      "format": "date-time",
+      "description": "Дата и время обработки"
+    }
+  },
+  "required": ["title", "link", "published"],
+  "additionalProperties": true
+}
