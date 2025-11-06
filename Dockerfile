@@ -22,17 +22,6 @@ ENV PYTHONUNBUFFERED=1
 
 WORKDIR /app
 
-# Добавляем системного пользователя без root-доступа
-#ARG UID=10001
-#RUN adduser \
-#    --disabled-password \
-#    --gecos "" \
-#    --home "/nonexistent" \
-#    --shell "/sbin/nologin" \
-#    --no-create-home \
-#    --uid "${UID}" \
-#    appuser
-
 # Копируем исходники в контейнер
 COPY . .
 
