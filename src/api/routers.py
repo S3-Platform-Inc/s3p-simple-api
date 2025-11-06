@@ -3,9 +3,8 @@ import random
 from typing import Annotated, Literal
 from fastapi import APIRouter, HTTPException, Query
 
-from schemas.refer import ReferItem
+from ..schemas.refer import ReferItem
 from ..services import s3p_service
-
 from ..schemas.document import DocumentItem
 
 router = APIRouter(prefix="/documents", tags=["documents"])
